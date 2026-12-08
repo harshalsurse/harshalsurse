@@ -12,7 +12,7 @@
 <br>GitHub
 </td>
 <td align="center" width="96">
-<a href="www.linkedin.com/in/harshalsurse"" target="_blank">
+<a href="https://www.linkedin.com/in/harshalsurse"" target="_blank">
 <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
 </a>
 <br>LinkedIn
