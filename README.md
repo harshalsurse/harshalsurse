@@ -52,7 +52,7 @@
 <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Data Analytics Animation" width="100%" />
 </td>
 <td align="left" width="58%" style="vertical-align: middle; padding: 20px;">
-<h3>Hey there! I'm Prathmesh Gote 👋</h3>
+<h3>Hey there! I'm Harshal Surse 👋</h3>
 <p>
 I am an analytical, detail-oriented <b>Data Analyst</b> passionate about turning messy, raw datasets into clear, actionable business insights. I work with <b>SQL, Python, Excel, and Power BI</b> to track KPIs, uncover trends, and support smarter product and operational decisions.
 </p>
