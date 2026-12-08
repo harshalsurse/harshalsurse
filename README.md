@@ -32,7 +32,7 @@
 </tr>
 </table>
 
-<a href="https://github.com/prathmeshgote">
+<a href="https://github.com/harshalsurse">
 <img src="https://komarev.com/ghpvc/?username=harshalsurese&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </a>
 
