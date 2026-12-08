@@ -33,7 +33,7 @@
 </table>
 
 <a href="https://github.com/prathmeshgote">
-<img src="https://komarev.com/ghpvc/?username=prathmeshgote&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=harshalsurese&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </a>
 
 <br><br>
